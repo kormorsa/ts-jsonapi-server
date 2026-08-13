@@ -1,2 +1,18 @@
 dist/
 node_modules/
+# IDE / OS
+.idea/
+.vs/
+.vscode/
+.DS_Store
+.antigravity/
+
+# build output & runtime data
+dist/
+artifacts/
+node_modules/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
